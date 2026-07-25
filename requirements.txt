@@ -1,0 +1,8 @@
+pandas
+numpy
+scipy
+yfinance
+xgboost
+scikit-learn
+pyarrow
+pytest
